@@ -1,0 +1,12 @@
+= kyq
+
+Structured-data processing for KYAML, I-JSON/JCS and Dhall. The current implementation effort is a native Rust migration with Creusot/Pearlite contracts and a separate Verus model. It is not yet qualified for broad estate admission.
+
+* https://github.com/metadatastician/kyq[Source and current development status]
+* https://github.com/metadatastician/kyq/blob/main/docs/KYAML_SPEC.adoc[Normative KYAML profile and diagnostic contract]
+* https://github.com/hyperpolymath/ijson-jcs[I-JSON/JCS canonicalisation library]
+* https://github.com/hyperpolymath/docmatrix[DocMatrix conversion infrastructure]
+* https://github.com/hyperpolymath/proven-cicd/pull/8[Shared CI integration work]
+* https://github.com/hyperpolymath/proven-tests-and-benches/pull/104[Reusable parser tests and benchmark support]
+
+Acceptance includes parser conformance, explicit proof boundaries, Windows/Linux/macOS execution, Wolfi on Podman, Guix/mise provisioning and read-only canaries across all forges and local estates. Do not infer those gates passed from the presence of configuration files.
